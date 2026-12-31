@@ -1,0 +1,159 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Knowledge Retrieval Platform</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<div class="container">
+
+    <header>
+        <h1>AI Knowledge Retrieval Platform</h1>
+        <p>Upload documents and retrieve information intelligently.</p>
+    </header>
+
+    <!-- Document Upload -->
+    <section class="card">
+        <h2>Upload Documents</h2>
+        <p>Upload PDF, DOCX, TXT or CSV files.</p>
+
+        <input type="file" id="fileInput" multiple
+               accept=".pdf,.docx,.txt,.csv">
+
+        <button type="button" id="uploadButton">Upload Documents</button>
+        <div id="uploadStatus"></div>
+    </section>
+
+    <!-- Initial Question -->
+    <section class="card">
+        <h2>Ask a Question</h2>
+        <p>Enter your first question to begin a conversation.</p>
+
+        <input type="text" id="queryInput"
+               placeholder="Enter your question here...">
+
+        <div class="voice-controls">
+            <button type="button" id="voiceInputButton">
+                🎤 Speak Your Question
+            </button>
+            <button type="button" id="stopVoiceInputButton">
+                Stop Listening
+            </button>
+        </div>
+
+        <p id="voiceStatus"></p>
+
+        <button type="button" id="searchButton">
+            Search Knowledge Base
+        </button>
+    </section>
+
+    <!-- Continuous Conversation -->
+    <section class="card conversation-card" id="conversationSection" hidden>
+        <h2>Conversation</h2>
+        <p class="conversation-description">
+            Your questions and answers will appear here.
+        </p>
+
+        <div id="searchResults" class="conversation-history"
+             aria-live="polite"></div>
+
+        <!-- Separate Follow-up Input -->
+        <div id="followupSection" class="followup-section" hidden>
+            <h3>Ask a Follow-up Question</h3>
+            <p>Continue the conversation without deleting your previous questions.</p>
+
+            <input type="text" id="followupInput"
+                   placeholder="Ask another question...">
+
+            <div class="voice-controls">
+                <button type="button" id="followupVoiceButton">
+                    🎤 Speak Follow-up
+                </button>
+                <button type="button" id="stopFollowupVoiceButton">
+                    Stop Listening
+                </button>
+            </div>
+
+            <p id="followupVoiceStatus"></p>
+
+            <button type="button" id="followupButton">
+                Send Follow-up
+            </button>
+        </div>
+    </section>
+
+    <!-- M4.1 Analytics Dashboard -->
+    <section class="card analytics-section">
+        <div class="analytics-header">
+            <div>
+                <h2>Knowledge Base Analytics</h2>
+                <p>Monitor query activity, answer quality and knowledge gaps.</p>
+            </div>
+
+            <button type="button" id="refreshAnalyticsButton">
+                Refresh Analytics
+            </button>
+        </div>
+
+        <p id="analyticsStatus">Loading analytics...</p>
+
+        <div class="analytics-grid">
+            <div class="analytics-card">
+                <h3>Total Queries</h3>
+                <p id="totalQueries">0</p>
+            </div>
+
+            <div class="analytics-card">
+                <h3>Answered Queries</h3>
+                <p id="answeredQueries">0</p>
+            </div>
+
+            <div class="analytics-card">
+                <h3>Unanswered Queries</h3>
+                <p id="unansweredQueries">0</p>
+            </div>
+
+            <div class="analytics-card">
+                <h3>Low-Confidence Responses</h3>
+                <p id="lowConfidenceQueries">0</p>
+            </div>
+
+            <div class="analytics-card">
+                <h3>Answer Rate</h3>
+                <p id="answerRate">0%</p>
+            </div>
+        </div>
+
+        <div class="analytics-details">
+            <div class="analytics-panel">
+                <h3>Common Query Topics</h3>
+                <div id="commonTopics">No data available.</div>
+            </div>
+
+            <div class="analytics-panel">
+                <h3>Query Type Distribution</h3>
+                <div id="queryDistribution">No data available.</div>
+            </div>
+
+            <div class="analytics-panel">
+                <h3>Detected Knowledge Gaps</h3>
+                <div id="knowledgeGaps">No data available.</div>
+            </div>
+
+            <div class="analytics-panel">
+                <h3>Recent Queries</h3>
+                <div id="recentQueries">No data available.</div>
+            </div>
+        </div>
+    </section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
