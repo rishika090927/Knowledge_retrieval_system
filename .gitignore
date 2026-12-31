@@ -1,0 +1,44 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# ChromaDB database
+chroma_db/
+
+# Uploaded documents
+uploads/*
+!uploads/.gitkeep
+
+# Processed document data
+processed_chunks/
+*.npz
+
+# IDE files
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+temp/
+tmp/
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
