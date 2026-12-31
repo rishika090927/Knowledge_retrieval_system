@@ -1,0 +1,16 @@
+```dockerignore
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+.git/
+.vscode/
+.idea/
+chroma_db/
+uploads/
+processed_chunks/
+*.npz
+*.log
+temp/
+tmp/
