@@ -1,5 +1,5 @@
 
-const API_URL = "http://127.0.0.1:8000";
+const API_URL =  "https://knowledge-retrieval-system-3mm9.onrender.com";
 
 let recognition = null;
 let isListening = false;
